@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIT-student</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container-fluid">
+            <span class="navbar-brand">BIT</span>
+            <a href="login.html" class="btn btn-danger btn-sm">Logout</a>
+        </div>
+    </nav>
+     <!-- navbar ends -->
+     
+     <div class="container-fluid">
+        <div class="row">
+              <!-- sidebar starts -->
+            <div class="col-md-2 bg-light vh-100 p-3">
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Dashboard</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="#">student</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="department.html">Department</a>
+                    </li>
+                </ul>
+
+            </div>
+            <div class="col-md-10 p-4">
+                <div class="row">
+                <h3>Students</h3>
+                <form action="">
+                    <label for="name" class="from-label">Student name</label>
+                    <input type="text" class="form-control" />
+
+                    <label for="register" class="from-label">Register no</label>
+                    <input type="text" class="form-control" />
+
+                    <label for="email" class="from-label">email</label>
+                    <input type="email" class="form-control" />
+
+                    <label for="phone" class="from-label">Student phone</label>
+                    <input type="number" class="form-control" />
+
+                    <label for="department" class="from-label">Student department</label>
+                    <input type="text" class="form-control" />
+                    
+                    <button  type="submit" class="btn btn-success">save</button>
+                </form>
+            </div>
+            <div class="row mt-3">
+                <h3>student list</h3>
+                <table class="table table-hover">
+                    <tr>
+                        <th>s.no</th>
+                        <th>student name</th>
+                        <th>register no</th>
+                        <th>email</th>
+                        <th>phone</th>
+                        <th>dept</th>
+                        <th></th>
+                    </tr> 
+                    <tr>
+                        <td>1</td>
+                        <td>sobi</td>
+                        <td>148</td>
+                        <td>sobi@gmail.com</td>
+                        <td>1234</td>
+                        <td>CT</td>
+                        <td>
+                            <button class="btn btn-warning">Edit</button>
+                            <button class="btn btn-danger">Delete</button>
+                        </td>
+
+                    </tr>
+                     <tr>
+                        <td>2</td>
+                        <td>sobana</td>
+                        <td>149</td>
+                        <td>sobana@gmail.com </td>
+                        <td>12445</td>
+                        <td>IT</td>
+                        <td>
+                            <button class="btn btn-warning">Edit</button> 
+                            <button class="btn btn-danger">Delete</button>
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>vv</td>
+                        <td>159</td>
+                        <td>vv@gmail.com </td>
+                        <td>82202</td>
+                        <td>IT</td>
+                        <td>
+                            <button class="btn btn-warning">Edit</button> 
+                            <button class="btn btn-danger">Delete</button>
+                        </td>
+
+                    </tr>
+                </table>
+            </div>
+        </div>
+        </div>
+    </div>
+</body>
+</html>
